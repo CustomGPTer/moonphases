@@ -12,6 +12,18 @@
 
 Moon Phase shows the Moon as it looks from where you are, with phases, rise and set times, a lunar calendar, eclipses, an explorable surface map with craters, seas and landing sites, and a night planner. Works offline. No internet permission.
 
+### Tonight
+
+- **Live Moon:** Phase and illumination, oriented for your location.
+- **Rise, set and transit:** With altitude and azimuth.
+- **Time lapse:** Step through the phases.
+
+### Explore
+
+- **Lunar calendar:** This month's phase events.
+- **Eclipses:** Upcoming lunar eclipses.
+- **Surface map:** Search craters, seas and landing sites.
+
 ## Download the Moon Phase APK
 
 - **Official download:** [torusapps.com/moonphases](https://torusapps.com/moonphases/), with the app's screens, release notes and privacy X-ray.
